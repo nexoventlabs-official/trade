@@ -28,7 +28,7 @@ export default function PricingSection({ billing, onChangeBilling, onUnlockPro }
   }
 
   return (
-    <section id="pricing">
+    <section id="pricing" className="pricing-section">
       <div className="wrap" style={{ textAlign: 'center' }}>
         <div className="tag">PRICING</div>
         <h2 className="rv">
@@ -56,13 +56,22 @@ export default function PricingSection({ billing, onChangeBilling, onUnlockPro }
           </button>
         </div>
 
-        <div className="plans" style={{ textAlign: 'left' }}>
-          <div className="card plan">
-            <div className="tag">STARTER</div>
-            <div className="pr">
-              ₹0<small> /forever</small>
+        <div className="plans pricing-grid" style={{ textAlign: 'left' }}>
+          {/* Starter Card — Dark Black + Subtle Blue Border */}
+          <div className="pricing-card is-starter">
+            <h3 className="pricing-title">Starter</h3>
+            <p className="pricing-subtitle">Try Apexx free every single day.</p>
+
+            <div className="pricing-price">
+              <span className="pricing-amount">₹0</span>
+              <span className="pricing-interval">forever</span>
             </div>
-            <ul>
+
+            <a className="pricing-btn is-blue" href="#analyser">
+              Try free
+            </a>
+
+            <ul className="pricing-features">
               <li>
                 <span className="li-ico">
                   <CheckIcon size={15} />
@@ -100,19 +109,35 @@ export default function PricingSection({ billing, onChangeBilling, onUnlockPro }
                 <span>Priority support</span>
               </li>
             </ul>
-            <a className="btn o" style={{ width: '100%' }} href="#analyser">
-              Try free
-            </a>
           </div>
 
-          <div className="card plan hot">
-            <div className="ribbon">BEST VALUE</div>
-            <div className="tag">APEXX PRO</div>
-            <div className="pr">
-              <span>{isMonthly ? '₹499' : '₹3,999'}</span>
-              <small>{isMonthly ? ' /month' : ' /year'}</small>
+          {/* Apexx Pro Card — MOST POPULAR + Warm Orange Top Glow */}
+          <div className="pricing-card is-popular">
+            <span className="pricing-popular-badge">MOST POPULAR</span>
+
+            <h3 className="pricing-title">Apexx Pro</h3>
+            <p className="pricing-subtitle">
+              {isMonthly
+                ? 'Flexible monthly plan — unlimited analyses.'
+                : 'Best value — save 33% every year.'}
+            </p>
+
+            <div className="pricing-price">
+              <span className="pricing-amount">{isMonthly ? '₹499' : '₹3,999'}</span>
+              <span className="pricing-interval">{isMonthly ? 'per month' : 'per year'}</span>
             </div>
-            <ul>
+
+            <a
+              className="pricing-btn is-orange"
+              id="buy"
+              href={waUrl(buyMessage)}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get Apexx Pro
+            </a>
+
+            <ul className="pricing-features">
               <li>
                 <span className="li-ico">
                   <CheckIcon size={15} />
@@ -152,16 +177,6 @@ export default function PricingSection({ billing, onChangeBilling, onUnlockPro }
                 <span>Priority WhatsApp support</span>
               </li>
             </ul>
-            <a
-              className="btn"
-              style={{ width: '100%' }}
-              id="buy"
-              href={waUrl(buyMessage)}
-              target="_blank"
-              rel="noopener"
-            >
-              Get Apexx Pro
-            </a>
           </div>
         </div>
 
@@ -188,4 +203,3 @@ export default function PricingSection({ billing, onChangeBilling, onUnlockPro }
     </section>
   );
 }
-
