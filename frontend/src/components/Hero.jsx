@@ -5,12 +5,12 @@ import { YouTubeIcon } from './Icons';
 const CYCLING_WORDS = ['NIFTY', 'Stocks', 'Options', 'Trades'];
 
 const TRUSTED_USERS = [
-  { src: '/images/avatars/u1.jpg', alt: 'Trader 1' },
-  { src: '/images/avatars/u2.jpg', alt: 'Trader 2' },
-  { src: '/images/avatars/u3.jpg', alt: 'Trader 3' },
-  { src: '/images/avatars/u4.jpg', alt: 'Trader 4' },
-  { src: '/images/avatars/u5.jpg', alt: 'Trader 5' },
-  { src: '/images/avatars/u6.jpg', alt: 'Trader 6' },
+  { src: '/customers/trusted-0.0pk~k3cl75us.webp', alt: 'Trusted trader 1' },
+  { src: '/customers/trusted-1.0lu8ht1g52wp.webp', alt: 'Trusted trader 2' },
+  { src: '/customers/trusted-2.0opl4z.wug385.webp', alt: 'Trusted trader 3' },
+  { src: '/customers/trusted-3.0tl8omp~qpw9h.webp', alt: 'Trusted trader 4' },
+  { src: '/customers/trusted-4.0zz16ds0ynigq.webp', alt: 'Trusted trader 5' },
+  { src: '/customers/trusted-5.0dl0h2.2tu3of.webp', alt: 'Trusted trader 6' },
 ];
 
 function useWordStep() {
