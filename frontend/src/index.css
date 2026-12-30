@@ -674,9 +674,7 @@ summary:focus-visible {
 .trusted-avatars {
   display: flex;
   align-items: center;
-  padding-right: 4px;
-  mask-image: linear-gradient(to right, #000 0%, #000 58%, rgba(0, 0, 0, 0.55) 82%, rgba(0, 0, 0, 0.14) 100%);
-  -webkit-mask-image: linear-gradient(to right, #000 0%, #000 58%, rgba(0, 0, 0, 0.55) 82%, rgba(0, 0, 0, 0.14) 100%);
+  background: transparent;
 }
 
 .trusted-avatar {
@@ -685,15 +683,28 @@ summary:focus-visible {
   border-radius: 50%;
   object-fit: cover;
   object-position: center 20%;
-  border: 2px solid #050507;
+  border: 1.5px solid #050507;
   margin-left: -12px;
-  background: #141418;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
-  transition: transform 0.25s ease;
+  background: transparent;
+  box-shadow: none;
+  display: block;
+  transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
 .trusted-avatar:first-child {
   margin-left: 0;
+}
+
+.trusted-avatar:nth-child(4) {
+  opacity: 0.88;
+}
+
+.trusted-avatar:nth-child(5) {
+  opacity: 0.62;
+}
+
+.trusted-avatar:nth-child(6) {
+  opacity: 0.34;
 }
 
 .trusted-label {
