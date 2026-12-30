@@ -2,7 +2,7 @@ import { FEATURES } from '../constants';
 
 export default function FeaturesSection() {
   return (
-    <section className="band features-bg" id="features">
+    <section className="features-bg" id="features">
       <div className="wrap features-content">
         <div className="tag">FEATURES</div>
         <h2 className="rv">

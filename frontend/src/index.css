@@ -1011,18 +1011,19 @@ h2 {
   border-block: 1px solid var(--border);
 }
 
-/* Features section with locked/fixed parallax trading map background */
+/* Features section with locked/fixed parallax trading map background seamlessly faded to dark black */
 .features-bg {
   position: relative;
   isolation: isolate;
-  padding: clamp(104px, 11vw, 156px) 0;
+  padding: clamp(120px, 12vw, 176px) 0;
   background-color: var(--bg);
   background-image: url("/images/features-chart-bg.jpg");
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  border-block: 1px solid rgba(143, 200, 255, 0.16);
+  border: 0;
+  border-block: none;
 }
 
 .features-bg::before {
@@ -1031,11 +1032,16 @@ h2 {
   inset: 0;
   z-index: 0;
   pointer-events: none;
+  backdrop-filter: saturate(0.32) brightness(0.78);
+  -webkit-backdrop-filter: saturate(0.32) brightness(0.78);
   background: linear-gradient(
     180deg,
-    rgba(5, 5, 7, 0.82) 0%,
-    rgba(5, 5, 7, 0.6) 48%,
-    rgba(5, 5, 7, 0.86) 100%
+    #050507 0%,
+    rgba(5, 5, 7, 0.88) 10%,
+    rgba(5, 5, 7, 0.56) 28%,
+    rgba(5, 5, 7, 0.56) 72%,
+    rgba(5, 5, 7, 0.88) 90%,
+    #050507 100%
   );
 }
 
