@@ -10,6 +10,7 @@ import FaqSection from './components/FaqSection';
 import FinalCtaSection from './components/FinalCtaSection';
 import Footer from './components/Footer';
 import WhatsAppFab from './components/WhatsAppFab';
+import TradeAssistant from './components/TradeAssistant';
 import PaywallDialog from './components/PaywallDialog';
 import ConfettiCanvas from './components/ConfettiCanvas';
 import CustomCursor from './components/CustomCursor';
@@ -89,6 +90,7 @@ export default function App() {
         <FinalCtaSection />
       </main>
       <Footer />
+      <TradeAssistant pro={pro} used={used} />
       <WhatsAppFab />
       <PaywallDialog
         open={paywallOpen}
