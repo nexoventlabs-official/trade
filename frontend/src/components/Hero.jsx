@@ -4,6 +4,15 @@ import { YouTubeIcon } from './Icons';
 
 const CYCLING_WORDS = ['NIFTY', 'Stocks', 'Options', 'Trades'];
 
+const TRUSTED_USERS = [
+  { src: '/images/avatars/u1.jpg', alt: 'Trader 1' },
+  { src: '/images/avatars/u2.jpg', alt: 'Trader 2' },
+  { src: '/images/avatars/u3.jpg', alt: 'Trader 3' },
+  { src: '/images/avatars/u4.jpg', alt: 'Trader 4' },
+  { src: '/images/avatars/u5.jpg', alt: 'Trader 5' },
+  { src: '/images/avatars/u6.jpg', alt: 'Trader 6' },
+];
+
 function useWordStep() {
   const [step, setStep] = useState(148);
 
@@ -180,6 +189,24 @@ export default function Hero() {
               <YouTubeIcon size={17} />
               <span>Subscribe on YouTube</span>
             </a>
+          </div>
+
+          <div className="trusted-row">
+            <div className="trusted-avatars" aria-hidden="true">
+              {TRUSTED_USERS.map((user) => (
+                <img
+                  key={user.src}
+                  src={user.src}
+                  alt={user.alt}
+                  className="trusted-avatar"
+                  loading="eager"
+                />
+              ))}
+            </div>
+            <div className="trusted-label">
+              <span>Trusted by</span>
+              <b>400+ users</b>
+            </div>
           </div>
         </div>
       </section>
